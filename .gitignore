@@ -1,0 +1,14 @@
+data/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+reports/data/
+
+# Personal notes, kept local
+RESUME_BULLETS.md
+STUDY_NOTES.md
+
+# Secrets
+.env
+.env.*

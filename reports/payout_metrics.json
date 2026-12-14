@@ -1,0 +1,70 @@
+{
+  "data": {
+    "train_rows": 70951,
+    "val_rows": 16944,
+    "test_rows": 18003,
+    "test_failure_rate": 0.06021218685774593,
+    "test_period": [
+      "2026-06-30",
+      "2026-08-31"
+    ]
+  },
+  "results": [
+    {
+      "model": "logistic_regression",
+      "roc_auc": 0.7701376800989476,
+      "pr_auc": 0.23797848895849388,
+      "brier": 0.199481591097002,
+      "top5pct": {
+        "flag_share": 0.05,
+        "precision": 0.34,
+        "recall": 0.2822878228782288,
+        "lift": 5.64669741697417
+      },
+      "top10pct": {
+        "flag_share": 0.1,
+        "precision": 0.2561111111111111,
+        "recall": 0.4252767527675277,
+        "lift": 4.253476322263223
+      }
+    },
+    {
+      "model": "lightgbm",
+      "roc_auc": 0.7798156301055887,
+      "pr_auc": 0.33259879081852445,
+      "brier": 0.047922516556106194,
+      "top5pct": {
+        "flag_share": 0.05,
+        "precision": 0.38333333333333336,
+        "recall": 0.3182656826568266,
+        "lift": 6.366374538745388
+      },
+      "top10pct": {
+        "flag_share": 0.1,
+        "precision": 0.26611111111111113,
+        "recall": 0.4418819188191882,
+        "lift": 4.419555658056581
+      },
+      "best_iteration": 98
+    }
+  ],
+  "lightgbm_recall_by_stage_top10pct": {
+    "ach_return": 0.3,
+    "onchain_drop": 0.7022900763358778,
+    "other": 0.07462686567164178,
+    "sweep_error": 0.07575757575757576,
+    "trade_failure": 0.09836065573770492
+  },
+  "top_features_gain_share": {
+    "fee_shortfall": 0.3469,
+    "fee_ratio": 0.1421,
+    "asset": 0.1199,
+    "bank_acct_verified": 0.1026,
+    "mempool_congestion": 0.0873,
+    "bank_acct_new": 0.0334,
+    "m_prior_fail_rate": 0.0206,
+    "market_vol": 0.0203,
+    "amount_usd": 0.0178,
+    "queue_depth": 0.0174
+  }
+}

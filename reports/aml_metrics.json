@@ -1,0 +1,40 @@
+{
+  "merchant_days": 51239,
+  "suspicious_merchant_days": 186,
+  "rule_baseline": {
+    "alerts": 1806,
+    "precision": 0.04540420819490587,
+    "recall": 0.44086021505376344
+  },
+  "isolation_forest": {
+    "roc_auc": 0.9874212525081989,
+    "pr_auc": 0.4685067622115359,
+    "top1pct": {
+      "alerts": 512,
+      "precision": 0.24609375,
+      "recall": 0.6774193548387096
+    },
+    "at_rule_alert_volume": {
+      "alerts": 1806,
+      "precision": 0.09136212624584718,
+      "recall": 0.8870967741935484
+    }
+  },
+  "recall_by_pattern": {
+    "structuring": {
+      "merchant_days": 83,
+      "rule_recall": 0.8072289156626506,
+      "iforest_top1pct_recall": 0.8674698795180723
+    },
+    "velocity": {
+      "merchant_days": 46,
+      "rule_recall": 0.17391304347826086,
+      "iforest_top1pct_recall": 0.30434782608695654
+    },
+    "round_trip": {
+      "merchant_days": 58,
+      "rule_recall": 0.13793103448275862,
+      "iforest_top1pct_recall": 0.7068965517241379
+    }
+  }
+}
